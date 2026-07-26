@@ -34,7 +34,8 @@ cmake --build build
 Using g++ / 使用 g++：
 
 ```bash
-g++ -std=c++11 -Iinclude src/main.cpp -o student-attendance-system
+g++ -std=c++14 -Wall -Wextra -Wpedantic -Iinclude \
+  src/main.cpp src/attendance_system.cpp -o student-attendance-system
 ./student-attendance-system
 ```
 
@@ -52,3 +53,21 @@ Keep the working directory at the repository root so the program can read and wr
 ## Data File / 数据文件
 
 The program reads and writes tab-separated data in `data/student_data.txt` by default. / 程序默认读写 `data/student_data.txt`，文件为制表符分隔的文本数据。
+
+Writes use a temporary file followed by an atomic replacement to reduce the risk
+of corrupting existing records. / 写入时先生成临时文件，再以原子替换方式更新，
+降低既有记录损坏风险。
+
+## Tests / 测试
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DATTENDANCE_ENABLE_SANITIZERS=ON
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure
+```
+
+## Contributing, security, and license / 贡献、安全与许可
+
+- [Contributing guide / 贡献指南](CONTRIBUTING.md)
+- [Security policy / 安全策略](SECURITY.md)
+- [MIT License](LICENSE)
