@@ -1,9 +1,10 @@
 # Student Attendance System / 大学生考勤系统
 
-[![CI](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml)
-[![Docs](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml)
+[![CI](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml)
 [![Language: C++14](https://img.shields.io/badge/language-C%2B%2B14-315b4a.svg)](CMakeLists.txt)
 [![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
+[![CMake build](https://img.shields.io/badge/CMake-build-064F8C?logo=cmake&logoColor=white)](CMakeLists.txt)
 
 English | 中文
 
