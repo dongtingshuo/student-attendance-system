@@ -6,6 +6,12 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
 [![CMake build](https://img.shields.io/badge/CMake-build-064F8C?logo=cmake&logoColor=white)](CMakeLists.txt)
 
+[![Compilers](https://img.shields.io/badge/Compilers-GCC%20%2F%20Clang-334155?style=flat)](.github/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/Tests-CTest-064F8C?style=flat)](.github/workflows/ci.yml)
+[![Sanitizers](https://img.shields.io/badge/Sanitizers-ASan%20%2F%20UBSan-334155?style=flat)](.github/workflows/ci.yml)
+![Interface](https://img.shields.io/badge/Interface-CLI-334155?style=flat)
+[![Storage](https://img.shields.io/badge/Storage-Text%20files-334155?style=flat)](data/)
+
 English | 中文
 
 ## Overview / 项目简介
