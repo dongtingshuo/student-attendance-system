@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "Student Attendance System / 大学生考勤系统",
+    "summary_en": "A C++ console-based student attendance management system. It supports record creation, search, update, deletion, sorting, statistics, and file-based persistence.",
+    "summary_zh": "一个基于 C++ 的控制台学生考勤系统，支持增删改查、排序、统计与文件持久化。"
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/github.README.md.in",
+      "output": "README.md"
+    }
+  ]
+}

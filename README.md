@@ -1,5 +1,10 @@
 # Student Attendance System / 大学生考勤系统
 
+[![CI](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/student-attendance-system/actions/workflows/docs.yml)
+[![Language: C++14](https://img.shields.io/badge/language-C%2B%2B14-315b4a.svg)](CMakeLists.txt)
+[![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
+
 English | 中文
 
 ## Overview / 项目简介
@@ -71,3 +76,5 @@ ctest --test-dir build --output-on-failure
 - [Contributing guide / 贡献指南](CONTRIBUTING.md)
 - [Security policy / 安全策略](SECURITY.md)
 - [MIT License](LICENSE)
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)
